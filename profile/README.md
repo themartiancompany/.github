@@ -61,14 +61,14 @@ The Martian Company is the group behind the
        href="https://github.com/themartiancompany/ur">
       <img
          src="https://raw.githubusercontent.com/themartiancompany/ur-data/a115cf44cc5e4441a34f46a51ace090809572afd/ur.png"
-         height="360"
+         height="355"
       />
     </a>
     <a
        href="https://github.com/themartiancompany/evmfs">
       <img
          src="https://raw.githubusercontent.com/themartiancompany/evmfs-data/2fb357f70c07ab25ef5c74b6558d23e63f8a26e2/evmfs.png"
-         height="360"
+         height="355"
       />
     </a>
   </div>
