@@ -45,7 +45,7 @@ The Martian Company is the group behind the
          href="https://github.com/themartiancompany">
         <img
            src="https://raw.githubusercontent.com/themartiancompany/dogeos-coding-style/cfbc2b6a31a80e651d66340de2237597f3b148fe/media/hip01.jpg"
-           height="350"
+           height="250"
         />
     </div>
     <div
@@ -54,7 +54,7 @@ The Martian Company is the group behind the
          href="https://github.com/themartiancompany/dogeos">
         <img
            src="https://raw.githubusercontent.com/themartiancompany/dogeos-data/c17f4d8ab98863c48d20e8d742861753278f2cc4/dogeos-landscape.png"
-           height="350"
+           height="250"
         />
       </a>
     </div>
@@ -67,7 +67,7 @@ The Martian Company is the group behind the
          href="https://github.com/themartiancompany/ur">
         <img
            src="https://raw.githubusercontent.com/themartiancompany/ur-data/a115cf44cc5e4441a34f46a51ace090809572afd/ur.png"
-           height="350"
+           height="250"
         />
       </a>
     </div>
@@ -77,7 +77,7 @@ The Martian Company is the group behind the
          href="https://github.com/themartiancompany/evmfs">
         <img
            src="https://raw.githubusercontent.com/themartiancompany/evmfs-data/2fb357f70c07ab25ef5c74b6558d23e63f8a26e2/evmfs.png"
-           height="350"
+           height="250"
         />
       </a>
     </div>
@@ -90,7 +90,7 @@ The Martian Company is the group behind the
          href="https://github.com/themartiancompany/gur">
         <img
            src="https://raw.githubusercontent.com/themartiancompany/gur-data/58b258b5093a2233d379bc5e7d8707686b9e5b44/gurbuild.png"
-           height="350"
+           height="250"
         />
       </a>
     </div>
@@ -100,7 +100,7 @@ The Martian Company is the group behind the
          href="https://github.com/themartiancompany/libevm">
         <img
            src="https://raw.githubusercontent.com/themartiancompany/libevm-data/dc70ed554eac6b9d5f0f7cff91b323c137dc1d72/libevm.png"
-           height="350"
+           height="250"
         />
       </a>
     </div>
