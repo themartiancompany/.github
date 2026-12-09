@@ -70,9 +70,6 @@ The Martian Company is the group behind the
            height="250"
         />
       </a>
-    </div>
-    <div
-       align="right">
       <a
          href="https://github.com/themartiancompany/evmfs">
         <img
