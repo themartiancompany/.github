@@ -56,7 +56,7 @@ The Martian Company is the group behind the
   </div>
   <div
      align="center"
-     height="400">
+     height="350">
     <a
        href="https://github.com/themartiancompany/ur">
       <img
