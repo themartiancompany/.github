@@ -74,19 +74,19 @@ The Martian Company is the group behind the
   </div>
   <div
      align="bottom"
-     height="410">
+     height="400">
     <a
        href="https://github.com/themartiancompany/gur">
       <img
          src="https://raw.githubusercontent.com/themartiancompany/gur-data/58b258b5093a2233d379bc5e7d8707686b9e5b44/gurbuild.png"
-         height="410"
+         height="400"
       />
     </a>
     <a
        href="https://github.com/themartiancompany/libevm">
       <img
          src="https://raw.githubusercontent.com/themartiancompany/libevm-data/dc70ed554eac6b9d5f0f7cff91b323c137dc1d72/libevm.png"
-         height="410"
+         height="400"
       />
     </a>
   </div>
